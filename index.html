@@ -2,60 +2,111 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Bazar Madibo</title>
+    <title>Bazar Madibo – France & Sénégal</title>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Bazar Madibo – Produits disponibles en France, parfums, produits du Sénégal et service Sénégal-France.">
+
     <style>
         body {
             margin: 0;
-            font-family: Arial, Helvetica, sans-serif;
-            background-color: #f5f5f5;
+            font-family: Arial, sans-serif;
+            background-color: #f6f2ec;
         }
 
+        /* HEADER */
         header {
             background-color: #8b0000;
             color: white;
             padding: 20px;
-            text-align: center;
+        }
+
+        .header-container {
+            max-width: 1100px;
+            margin: auto;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            flex-wrap: wrap;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo img {
+            width: 60px;
         }
 
         nav a {
             color: white;
-            margin: 0 15px;
+            margin-left: 20px;
             text-decoration: none;
             font-weight: bold;
         }
 
+        /* SECTIONS */
         section {
-            padding: 40px 20px;
-            max-width: 1000px;
+            max-width: 1100px;
             margin: auto;
+            padding: 50px 20px;
         }
 
         h2 {
+            text-align: center;
             color: #8b0000;
         }
 
+        /* PRODUITS */
         .products {
             display: grid;
             grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-            gap: 20px;
+            gap: 25px;
+            margin-top: 30px;
         }
 
         .product {
             background: white;
-            padding: 20px;
             border-radius: 8px;
-            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+            overflow: hidden;
             text-align: center;
         }
 
         .product img {
-            max-width: 100%;
-            height: 150px;
+            width: 100%;
+            height: 160px;
             object-fit: cover;
-            border-radius: 5px;
         }
 
+        .product h3 {
+            background-color: #8b0000;
+            color: white;
+            margin: 0;
+            padding: 10px;
+        }
+
+        .product p {
+            padding: 15px;
+        }
+
+        /* SERVICE */
+        .service {
+            background-color: #fff;
+            border-radius: 10px;
+            padding: 30px;
+            text-align: center;
+            box-shadow: 0 3px 6px rgba(0,0,0,0.15);
+        }
+
+        /* CONTACT */
+        .contact p {
+            text-align: center;
+            font-size: 18px;
+        }
+
+        /* FOOTER */
         footer {
             background-color: #222;
             color: white;
@@ -64,53 +115,75 @@
         }
     </style>
 </head>
+
 <body>
 
 <header>
-    <h1>Bazar Madibo</h1>
-    <nav>
-        <a href="#accueil">Accueil</a>
-        <a href="#produits">Produits</a>
-        <a href="#contact">Contact</a>
-    </nav>
+    <div class="header-container">
+        <div class="logo">
+            <img src="logo.png" alt="Logo Bazar Madibo">
+            <div>
+                <h1>Bazar Madibo</h1>
+                <small>France 🇫🇷 – Sénégal 🇸🇳</small>
+            </div>
+        </div>
+
+        <nav>
+            <a href="#accueil">Accueil</a>
+            <a href="#produits">Produits</a>
+            <a href="#service">Service</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </div>
 </header>
 
 <section id="accueil">
     <h2>Bienvenue chez Bazar Madibo</h2>
-    <p>
-        Bazar Madibo vous propose une large gamme de produits du quotidien :
-        alimentation, vêtements, accessoires et bien plus encore à des prix accessibles.
+    <p style="text-align:center; font-size:18px;">
+        Produits disponibles en France, parfums, produits du Sénégal  
+        et service d’envoi Sénégal → France.
     </p>
 </section>
 
 <section id="produits">
     <h2>Nos Produits</h2>
+
     <div class="products">
         <div class="product">
-            <img src="https://via.placeholder.com/300" alt="Produit 1">
-            <h3>Produit 1</h3>
-            <p>Description du produit</p>
+            <img src="https://images.unsplash.com/photo-1594035910387-fea47794261f" alt="Parfums">
+            <h3>Parfums de France</h3>
+            <p>Parfums authentiques disponibles en France.</p>
         </div>
 
         <div class="product">
-            <img src="https://via.placeholder.com/300" alt="Produit 2">
-            <h3>Produit 2</h3>
-            <p>Description du produit</p>
+            <img src="https://images.unsplash.com/photo-1615484477201-9f4953340fab" alt="Produits Sénégalais">
+            <h3>Produits Sénégalais</h3>
+            <p>Produits alimentaires et artisanaux du Sénégal.</p>
         </div>
 
         <div class="product">
-            <img src="https://via.placeholder.com/300" alt="Produit 3">
-            <h3>Produit 3</h3>
-            <p>Description du produit</p>
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d" alt="Service Sénégal France">
+            <h3>Service Sénégal → France</h3>
+            <p>Nous acheminons vos produits du Sénégal vers la France.</p>
         </div>
     </div>
 </section>
 
-<section id="contact">
+<section id="service">
+    <h2>Service Sénégal – France</h2>
+    <div class="service">
+        <p>
+            Vous souhaitez envoyer des produits du Sénégal vers la France ?  
+            <strong>Bazar Madibo</strong> s’occupe du transport, du suivi et de la livraison.
+        </p>
+    </div>
+</section>
+
+<section id="contact" class="contact">
     <h2>Contact</h2>
-    <p>📍 Adresse : Votre adresse ici</p>
-    <p>📞 Téléphone : +XXX XXX XXX</p>
+    <p>📞 Téléphone : +33 XXX XXX XXX</p>
     <p>📧 Email : contact@bazarmadibo.com</p>
+    <p>📍 France & Sénégal</p>
 </section>
 
 <footer>
